@@ -24,6 +24,19 @@ The "EFMW equation" appears in several forms that do not match each other:
 | `2025-06-16_The-EFMW-Scalar-Field-Equation` | \( \Box\phi - \frac{\alpha^2}{c^2}\partial_t^2\phi = \frac{4\pi}{c^2}(E+Pc) \); also \( G_{\mu\nu}+\Lambda g_{\mu\nu}+\alpha T^{\text{cog}}_{\mu\nu} = \frac{8\pi G}{c^4}T_{\mu\nu} \) ("cognitive stress-energy tensor") |
 | `2025-06-29_The-EFMW-Equation` | \( \Box\phi - \frac{1}{c^2}\partial_t^2(a^2\phi) = \frac{4\pi}{c^2}(E+Pc) \), with \( \phi \) read as a "memory field scalar" \( \Psi \) |
 
+### Canonical equation crosswalk
+
+The [pinned Canonical 102](https://github.com/enuminous/Monolithic_102_EFMW/blob/4129cc6e86396b6752433c80a78439662b441836/CANONICAL_102.md) supplies stable IDs. A transcription match establishes formula identity at the displayed level. Physical and dimensional interpretation require the corresponding symbol definitions and assumptions.
+
+| Historical form | Canonical relation and disposition |
+|---|---|
+| January 27 tensor-divergence expression | ME-006 is a related information tensor and ME-007 is a related gravitational equation. Equivalence is unresolved. The historical expression uses divergences and a cognitive time derivative. Free indices, units, and the potential and recursion terms need reconciliation. |
+| February 18 EFMW Prime integral | Canonical mapping unresolved. The integration domain and measure, units of the integrand, and interpretation of the decay rates need to be established. |
+| June 6 force law | Canonical mapping unresolved. The particle variables define the Newtonian part. The added tensor terms need a specified vector contraction and force dimensions. |
+| June 16 scalar-field relation | ME-002 matches the displayed formula, including the α² coefficient and E + Pc source. The interpretation and units of E and P, and the spacetime and boundary assumptions for any calculation, remain source obligations. |
+| June 16 cognitive stress equation | ME-007 is related. Equivalence requires matching the α and κ normalizations, moving the source consistently across the equality, and identifying the two stress tensors under the same unit convention. |
+| June 29 memory-field scalar | ME-002 is related. Equivalence is unresolved for time-dependent a. The product derivative generates additional terms and the identification of φ with the memory field needs assumptions. |
+
 Related posts: *EFMW Field / EFMW Field Theory* (`2025-07-15_Properties-of-the-EFMW-Field`); *Expanded EFMW Acronyms & Fully Developed Equations* (`2025-02-23`); *Unifying All the Equations into a Single Master Expression of the Wave* (`2025-05-31`); *The Complete EFMW Open Source Physics Document* (`2025-02-26`); *Primer on the EFMW Framework* and *47 EFMW F.A.Q.s* (`2025-06-25`).
 
 ---
