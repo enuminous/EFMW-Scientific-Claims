@@ -1,5 +1,9 @@
 # Scientific axioms, theories, laws and hypotheses in `enuminous/medium` and `enuminous/medium2`
 
+> **Scientific correction (2026-11-30; EP-003/004):** Historical assertions that EFMW solved or verified any Millennium Prize problem are withdrawn as established results; the conjectures are not thereby refuted. Distinct EFMW formula variants cannot be treated as equivalent without a typed derivation. [Central corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
+**Interpretation:** Historical words such as proof, validation and solution are quotations of past claims, not current scientific dispositions. The January 27 tensor-divergence expression has a free-index mismatch as written; no missing contraction or dimensional definition is supplied by a common name.
+
 ## Scope and method
 
 * **Sources:** `github.com/enuminous/medium` (1,101 files) and `github.com/enuminous/medium2` (1,002 files). Both are HTML exports of Medium posts by Matthew Chenoweth Wright (also credited to "MillieComplex" / "Millie Sievert", which the author describes as his AI). The posts run from 2016 to August 2025, and most are from January–August 2025. 101 file names appear in both repositories. About 1.6 million words in total.
