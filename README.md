@@ -1,5 +1,7 @@
 # EFMW-Scientific-Claims
 
+> **Scientific correction (2026-11-30; EP-003/004):** Historical assertions that EFMW solved or verified any Millennium Prize problem are withdrawn as established results; the conjectures are not thereby refuted. Distinct EFMW formula variants cannot be treated as equivalent without a typed derivation. [Central corrigendum](https://github.com/enuminous/EFMW/blob/main/review/ERROR_PROPAGATION_CORRIGENDUM_2026-11-30.md).
+
 <!-- ENUMINOUS-UNIFIED-NAV:START -->
 ## Repository navigation
 
